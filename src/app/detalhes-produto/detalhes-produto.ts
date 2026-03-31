@@ -1,11 +1,11 @@
 import { CommonModule } from '@angular/common';
 import { isNgContainer } from '@angular/compiler';
 import { Component } from '@angular/core';
-import { ActivatedRoute } from '@angular/router';
+import { ActivatedRoute, RouterModule } from '@angular/router';
 
 @Component({
   selector: 'app-detalhes-produto',
-  imports: [CommonModule],
+  imports: [CommonModule, RouterModule],
   standalone: true,
   templateUrl: './detalhes-produto.html',
   styleUrl: './detalhes-produto.css',
